@@ -1,4 +1,4 @@
-package com.Zepapp.admin_service;
+package com.zepapp.admin_service;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
