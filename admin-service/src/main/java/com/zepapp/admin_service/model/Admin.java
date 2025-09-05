@@ -1,5 +1,7 @@
+package com.zepapp.admin_service.model;
 import jakarta.persistence.*;
 import java.time.LocalDateTime;
+
 
 @Entity
 @Table(name = "admin")
@@ -81,5 +83,18 @@ public class Admin {
     public LocalDateTime getCreatedAt() {
         return createdAt;
     }
+
+    @Transient
+private String password;
+
+public String getPassword() {
+    return password;
+}
+
+public void setPassword(String password) {
+    this.password = password;
+}
+
+
 }
 

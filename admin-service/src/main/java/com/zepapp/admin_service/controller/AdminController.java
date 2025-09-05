@@ -1,6 +1,9 @@
+package com.zepapp.admin_service.controller;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
+import com.zepapp.admin_service.services.AdminService;
+import com.zepapp.admin_service.model.Admin;
 
 import java.util.List;
 
@@ -19,7 +22,7 @@ public class AdminController {
     }
 
     // ✅ Get all admins
-    @GetMapping
+    @GetMapping("/getAdmins")
     public ResponseEntity<List<Admin>> getAllAdmins() {
         return ResponseEntity.ok(adminService.getAllAdmins());
     }
